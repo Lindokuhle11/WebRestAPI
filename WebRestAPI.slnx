@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WebRestAPI.API/WebRestAPI.API.csproj" />
+  <Project Path="WebRestAPI.Application/WebRestAPI.Application.csproj" />
+  <Project Path="WebRestAPI.Domain/WebRestAPI.Domain.csproj" />
+  <Project Path="WebRestAPI.Infrastructure/WebRestAPI.Infrastructure.csproj" />
+</Solution>
